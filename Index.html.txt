@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cinebox</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>🎬 Cinebox</h1>
+  <input type="text" id="search" placeholder="Search movies...">
+</header>
+
+<section>
+  <h2>🔥 Trending</h2>
+  <div id="movies" class="grid"></div>
+</section>
+
+<section>
+  <h2>💾 Watchlist</h2>
+  <div id="watchlist" class="grid"></div>
+</section>
+
+<script src="app.js"></script>
+
+</body>
+</html>
